@@ -1,0 +1,1 @@
+{"bundle":"t001_left_join_on_vs_where","source_file":"SAS.sas","source_blob_sha":"0ddf798f414ce86b2356599e8539e0aaa23ed211","source_commit":"a1d891999f51241f8581d9eeef19d7b4de4a7133","notes":"The two LEFT JOIN ON-vs-WHERE queries from SAS.sas, unchanged; mock tables a and b added as inline datalines."}

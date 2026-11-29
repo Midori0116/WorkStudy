@@ -1,0 +1,14 @@
+                                                   The Jenner System               12:14 Sunday, November 29, 2026     1
+
+      id  sex            age        id       key  sex            age
+--------------------------------------------------------------------
+       1  M               20         1        10  M               20
+       3  F               45         3        10  F               45
+       2  F               31         .         .                   .
+       4  M               52         .         .                   .
+                                                   The Jenner System               12:14 Sunday, November 29, 2026     2
+
+      id  sex            age        id       key  sex            age
+--------------------------------------------------------------------
+       1  M               20         1        10  M               20
+       3  F               45         3        10  F               45

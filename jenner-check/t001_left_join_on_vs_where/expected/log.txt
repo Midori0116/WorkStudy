@@ -1,0 +1,55 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* mock input tables a and b for the LEFT JOIN comparison */
+4          data a;
+5            input id sex $ age;
+6            datalines;
+11         ;
+12         run;
+NOTE: DATA WORK.A
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: The data set WORK.A has 4 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13         data b;
+14           input id key sex $ age;
+15           datalines;
+19         ;
+20         run;
+NOTE: DATA WORK.B
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.B has 3 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21
+22         /*　LEFT JOINと条件指定の場合  */
+23         /* https://www.youtube.com/watch?v=6_XTzoSUazo */
+24         /*　and */
+25         proc sql;
+26         select * from a
+27         left join b
+28         on a.id=b.id
+29         and b.key =10; /*  本物のleftjoin */
+30         quit;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+31
+32         /* where */
+33         proc sql;
+34         select * from a
+35         left join b
+36         on a.id=b.id
+37         /* ↑が先に実行された　↓上の結果をもっとにWHERE */
+38         WHERE b.key =10;
+39         quit;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
